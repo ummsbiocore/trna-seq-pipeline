@@ -1,0 +1,12 @@
+name: via
+channels:
+   - conda-forge
+   - bioconda
+   - defaults
+   - mamba
+dependencies:
+   - mimseq=1.3.5
+   - umi_tools=1.1.4
+   - trimmomatic=0.39
+   - fastqc=0.12.1
+   - fastx_toolkit=0.0.14
