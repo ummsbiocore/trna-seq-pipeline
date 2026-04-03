@@ -128,7 +128,7 @@ output:
  tuple val(name), file("reads/*.fastq.gz")  ,emit:g3_18_reads01_g3_31 
  path "*.{fastx,trimmomatic}.log"  ,emit:g3_18_log_file10_g3_11 
 
-container "${ params.IMAGE_BASE ? "${params.IMAGE_BASE}/trimmomatic:1.0" : "quay.io/viascientific/trimmomatic:1.0" }"
+container "${ params.IMAGE_BASE ? "${params.IMAGE_BASE}/trimmomatic:1.0" : "quay.io/ummsbiocore/trimmomatic:1.0" }"
 
 
 when:
@@ -367,7 +367,7 @@ output:
  tuple val(name), file("result/*.fastq.gz")  ,emit:g3_23_reads00_g3_19 
  path "${name}.*.log"  ,emit:g3_23_log_file10_g3_24 
 
-container "${ params.IMAGE_BASE ? "${params.IMAGE_BASE}/fastq_preprocessing:1.0" : "quay.io/viascientific/fastq_preprocessing:1.0" }"
+container "${ params.IMAGE_BASE ? "${params.IMAGE_BASE}/fastq_preprocessing:1.0" : "quay.io/ummsbiocore/fastq_preprocessing:1.0" }"
 
 when:
 params.run_UMIextract == "yes" 
